@@ -1,3 +1,8 @@
+---
+metadata:
+  update: false
+---
+
 # Project review: instructions
 
 How to score each group's GenAI System Design project. One page per group (`01-mms.md` … `12-ip.md`).
